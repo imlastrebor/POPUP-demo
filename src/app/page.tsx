@@ -2,7 +2,7 @@ import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <div className={styles.canvas}>
+    <div className={`${styles.canvas} ${styles.bgBlue}`}>
       <div className={styles.browser}>
         <div className={styles.topbar}>
           <div className={styles.dots}>

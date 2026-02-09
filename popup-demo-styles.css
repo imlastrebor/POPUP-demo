@@ -1,0 +1,49 @@
+.up-popup-buttons {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+    margin: 8px 0;
+}
+
+.up-popup-buttons > button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, #6c8cff, #4c5dff);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+  box-shadow: 0 10px 24px rgba(76, 93, 255, 0.25);
+  transition: transform 0.16s ease, box-shadow 0.16s ease,
+    background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+  cursor: pointer;
+}
+
+.up-popup-buttons > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(76, 93, 255, 0.3);
+  background: linear-gradient(135deg, #5f7bff, #404ff0);
+}
+
+.up-popup-buttons > button:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 18px rgba(76, 93, 255, 0.25);
+}
+
+.up-popup-buttons > button:focus-visible {
+  outline: none;
+  border-color: rgba(76, 93, 255, 0.4);
+  box-shadow: 0 0 0 3px rgba(76, 93, 255, 0.25),
+    0 10px 24px rgba(76, 93, 255, 0.2);
+}
+
+.up-popup-buttons > button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

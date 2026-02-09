@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -25,6 +26,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <nav className="site-nav">
+          <Link href="/">Etusivu</Link>
+          <Link href="/hakija">Hakija</Link>
+          <Link href="/asukas">Asukas</Link>
+          <Link href="/info">Info</Link>
+        </nav>
         {children}
         {/* Upseller Embed Script - left unchanged per vendor snippet */ }
         <script src="https://embed.upseller.cloud/plugin-v5/embed.js" async />

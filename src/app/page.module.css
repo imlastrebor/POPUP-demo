@@ -7,6 +7,26 @@
   padding: 32px;
 }
 
+.bgBlue {
+  background: #7bc6ff;
+}
+
+.bgMint {
+  background: #b6f2df;
+}
+
+.bgPeach {
+  background: #ffd9b8;
+}
+
+.bgLavender {
+  background: #d8d6ff;
+}
+
+.bgGrey {
+  background: #e6ecf5;
+}
+
 .browser {
   width: min(980px, 100%);
   background: #f9fbff;

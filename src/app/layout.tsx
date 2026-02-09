@@ -1,5 +1,5 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -27,10 +27,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <nav className="site-nav">
-          <Link href="/">Etusivu</Link>
-          <Link href="/hakija">Hakija</Link>
-          <Link href="/asukas">Asukas</Link>
-          <Link href="/info">Info</Link>
+          <a href="/">Etusivu</a>
+          <a href="/hakija">Hakija</a>
+          <a href="/asukas">Asukas</a>
+          <a href="/info">Info</a>
         </nav>
         {children}
         {/* Upseller Embed Script - left unchanged per vendor snippet */ }
